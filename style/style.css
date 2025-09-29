@@ -1,0 +1,176 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    background-color: #2C2C2C;
+    padding: 10px 50px;
+    align-items: center;
+}
+.icono-buscador{
+    height: 30px;
+}
+.seccion-principal {
+    background-image: url(../assets/images/background.png);
+    background-size: cover;         
+    background-position: center;                                                              
+    color: white;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    height: 800px;
+}
+.bloque-contenido{
+    width: 700px;
+    margin-left: 100px;
+}
+.bloque-contenido h1{
+    font-size: 100px;
+    font-weight: lighter;
+    padding-bottom: 20px;
+}
+.bloque-contenido p {
+    font-size: 30px;
+    padding-bottom: 30px;
+}
+.bloque-contenido button{
+    background-color: #FF6309;
+    padding: 20px 90px ;
+    color: white;
+    border: none;
+    font-size: 30px;
+    border-radius: 5px;
+}
+.seccion-naranja{
+    background-color: #FF6309;
+}
+.bloque-titulo{
+    color: white;
+    font-weight: lighter;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 90px;
+    margin-bottom: 100px;
+}
+.bloque-titulo h2{
+    font-size: 70px;
+}
+.bloque-titulo p{
+    font-size: 25px;
+    padding-inline: 300px;
+    text-align: center;
+}
+.contenedor-tours{
+    display: flex;
+    justify-content: space-evenly;
+    padding-bottom: 60px;
+    flex-wrap: wrap;    
+}
+.card-tour{
+    background-color: #2C2C2C;
+    width: 373px;
+    color: white;
+    text-align: center;
+    padding-bottom: 10px;
+}
+.card-tour h3{
+    font-size: 30px;
+    font-weight: lighter;
+    padding-block: 20px;
+}
+.card-tour p{
+    font-size: 20px;
+    padding: 10px;
+    font-weight: lighter;
+}
+.seccion-precios{
+    background-color: #2C2C2C;
+}
+.contenedor-precios{
+    display: flex;
+    justify-content: space-evenly;
+    padding-bottom: 60px;
+    flex-wrap: wrap;   
+}
+.card-precio{
+    background-color: #FF6309;
+    width: 373px;
+    color: white;
+    text-align: center;
+    padding-bottom: 10px;
+    padding: 20px;
+    border-radius: 5px;
+}
+.card-precio img{
+    padding-top: 30px;
+}
+.card-precio h3{
+    padding-top: 40px;
+    padding-bottom: 10px;
+    font-size: 30px;
+    font-weight: lighter;
+}
+.card-precio p{
+    font-size: 20px;
+    font-weight: lighter;
+}
+.btn-precio{
+    padding: 10px 100px;
+    background-color: #2C2C2C;
+    color: white;
+    font-size:20px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+.pie-pagina{
+    background-color: #FF6309;
+    color: white;
+    text-align: center;
+    padding: 40px;
+    font-size: 20px;
+}
+@media(max-width:1279px){
+    .bloque-titulo p{
+        padding-inline: 20px;
+    }
+    .contenedor-tours{
+        gap: 10px;
+    }
+    .contenedor-precios{
+        gap: 10px;
+    }
+}
+@media(max-width:768px){
+    .bloque-contenido{
+        margin-left: 0;
+        text-align: center;
+    }
+    .bloque-contenido h1{
+        font-size: 50px;
+    }
+} 
+@media (max-width:480px){
+    .bloque-contenido button{
+        padding: 20px 80px;
+        font-size: 20px;
+    }
+    .card-tour{
+        width: 300px;
+    }
+    .card-tour img {
+        width: 300px;
+    }
+    .bloque-titulo{
+        text-align: center;
+    }
+    .pie-pagina{
+        font-size: 17px;
+        padding: 10px;
+    }
+}
